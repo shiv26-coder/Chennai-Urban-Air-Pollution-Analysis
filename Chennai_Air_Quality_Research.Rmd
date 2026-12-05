@@ -1,0 +1,67 @@
+---
+title: "Chennai_Air_Quality_Research"
+output: html_document
+date: "2026-11-04"
+```{r}
+install.packages(c(
+  "readr",
+  "dplyr",
+  "lubridate",
+  "ggplot2",
+  "tidyr",
+  "stringr"
+))
+```
+
+```{r}
+library(readr)
+library(dplyr)
+library(lubridate)
+library(ggplot2)
+library(tidyr)
+library(stringr)
+```
+
+```{r}
+
+# =================================================
+# CONFERENCE PAPER
+# Statistical Analysis of Air Pollution in Chennai
+# Study Period: 2024-2025
+# =================================================
+
+# Step 1: Load libraries
+
+library(readr)
+library(dplyr)
+library(lubridate)
+library(ggplot2)
+library(tidyr)
+library(stringr)
+
+# Step 2: Check working directory
+
+getwd()
+
+# Step 3: Create project folders
+
+dir.create("Dataset", showWarnings = FALSE)
+dir.create("Results", showWarnings = FALSE)
+dir.create("Graphs", showWarnings = FALSE)
+
+# Step 4: Display project information
+
+cat("Project: Chennai Air Quality Analysis\n")
+cat("Location: Chennai, Tamil Nadu\n")
+cat("Study Period: 2024-2025\n")
+cat("Programming Language: R\n")
+cat("Analysis Type: Statistical Analysis\n")
+
+# Step 5: Check installed packages
+
+packageVersion("ggplot2")
+packageVersion("dplyr")
+packageVersion("readr")
+
+```
+
